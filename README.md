@@ -12,12 +12,17 @@ This project is a simple Password Generator Web Application built using HTML, CS
   - Lowercase letters (a-z)
   - Numbers (0-9)
   - Special characters (!@#$%^&*)
-- Copy password to clipboard
-- User-friendly interface
-- Real-time length display
 
 ## 🛠️ Technologies Used
-
 - HTML5
 - CSS3
-- JavaScript 
+- JavaScript
+   
+## ▶️ How to Run the Project
+
+1. Download or clone the repository:
+   ```bash
+   git clone https://github.com/your-username/password-generator.git
+2.Open the project folder
+3.Run the project:
+4. Open index.html in any web browser
